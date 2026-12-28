@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MELTLINE — sweep straighter, melt your own line</title>
+<style>
+  html, body { margin: 0; min-height: 100%; background: #062033; }
+  body { display: grid; place-items: center; font-family: system-ui, sans-serif; }
+  main { width: min(1280px, 100vw); }
+  canvas { display: block; width: 100%; height: auto; border-radius: 10px;
+           box-shadow: 0 18px 60px rgba(0,0,0,0.55); cursor: crosshair; }
+  p { color: #bfe6f7; text-align: center; margin: 10px 16px 18px; font-size: 15px; }
+  strong { color: #ffd23e; }
+</style>
+</head>
+<body>
+<main>
+  <canvas id="rink" width="1280" height="720" aria-label="MELTLINE curling sheet seen from above"></canvas>
+  <p><strong>MELTLINE</strong> — the harder you sweep, the straighter it runs, but the ice
+     remembers and melts under your next stone. Mouse aim, wheel weight, A/D curl,
+     1 draw · 2 guard · 3 takeout, click to deliver, hold to sweep, L season ledger.</p>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
