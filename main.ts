@@ -175,3 +175,4 @@ function refusalReport(dir: string, root: 'game' | 'app', caps: DossierCaps, err
     `(buildDossier stopped at the first it met: ${err.message})`,
   ].join('\n');
 }
+// HOTLANE entrypoint: dossier writer for the sweep-heat curling game (16 skips, 18 gear, 24 dilemmas).
