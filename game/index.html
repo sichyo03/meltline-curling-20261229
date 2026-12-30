@@ -3,24 +3,34 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MELTLINE — sweep straighter, melt your own line</title>
+<title>HOTLANE — sweep heat, pay later: curling vs 16 AI skips, 18 gear upgrades, 24 dilemmas, 12,288-line season ledger</title>
 <style>
-  html, body { margin: 0; min-height: 100%; background: #062033; }
-  body { display: grid; place-items: center; font-family: system-ui, sans-serif; }
-  main { width: min(1280px, 100vw); }
-  canvas { display: block; width: 100%; height: auto; border-radius: 10px;
-           box-shadow: 0 18px 60px rgba(0,0,0,0.55); cursor: crosshair; }
-  p { color: #bfe6f7; text-align: center; margin: 10px 16px 18px; font-size: 15px; }
-  strong { color: #ffd23e; }
+  html, body { margin: 0; background: #071827; color: #dceef7;
+    font-family: Arial, Helvetica, sans-serif; }
+  main { max-width: 1280px; margin: 0 auto; padding: 0; box-sizing: border-box; }
+  canvas { width: min(100%, 177.78vh); margin: 0 auto; height: auto; display: block; border-radius: 14px;
+    box-shadow: 0 18px 50px rgba(0,0,0,.45); touch-action: none; }
+  p { font-size: 15px; line-height: 1.55; margin: 12px 4px; }
+  b { color: #ffd166; }
 </style>
 </head>
 <body>
 <main>
-  <canvas id="rink" width="1280" height="720" aria-label="MELTLINE curling sheet seen from above"></canvas>
-  <p><strong>MELTLINE</strong> — the harder you sweep, the straighter it runs, but the ice
-     remembers and melts under your next stone. Mouse aim, wheel weight, A/D curl,
-     1 draw · 2 guard · 3 takeout, click to deliver, hold to sweep, L season ledger.</p>
+  <canvas id="rink" width="1280" height="720"></canvas>
+  <p><b>How to play:</b> call the shot first (keys <b>1–6</b>: draw, guard, takeout,
+  freeze, peel, raise), aim with <b>←→</b>, set weight with <b>↑↓</b> or the wheel,
+  pick in-turn / out-turn with <b>Q/E</b>, throw with <b>Space</b>, then hold
+  <b>Space</b> to sweep. Sweeping straightens and carries this stone — but heats a
+  melt lane the next stone must survive: it curls harder and runs faster on your
+  own warm track, so cut the weight the HUD names. Between ends pick a
+  dilemma card (<b>7/8</b>: stamina / pressure / melt-heat / hammer trade-offs,
+  24 in the deck), equip 18 gear upgrades (<b>B/V/N</b> broom/slider/shoes),
+  and climb a ladder of 16 named AI skips. <b>Z</b> house zoom,
+  <b>G</b> ghost replay, <b>L</b> ladder, gear panel &amp; season ledger, <b>H</b> 2-player
+  hotseat, <b>X</b> brush touches the stone (burned), <b>R</b> restart.
+  Eight ends, sixteen stones an end, hammer and steal, 5-rock free-guard rule,
+  hog-line removal, caliper measure, extra end if tied.</p>
 </main>
-<script type="module" src="src/main.js"></script>
+<script type="module" src="src/main-game.js"></script>
 </body>
 </html>
